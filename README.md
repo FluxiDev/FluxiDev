@@ -12,14 +12,14 @@ i build sites and games, then immediately start the next one before the last one
 <hr>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=FluxiDev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github">
-  <img src="https://github-readme-stats.vercel.app/api?username=FluxiDev&show_icons=true&theme=default&hide_border=true&rank_icon=github" width="400" alt="GitHub stats">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=FluxiDev&layout=compact&theme=tokyonight&hide_border=true">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FluxiDev&layout=compact&theme=default&hide_border=true" width="400" alt="Most used languages">
-</picture>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FluxiDev&theme=github_dark" alt="Profile">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FluxiDev&theme=github_dark" alt="GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FluxiDev&theme=github_dark" alt="Top languages">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FluxiDev&theme=github_dark" alt="Languages by commit">
 </p>
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)](#)
