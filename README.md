@@ -1,13 +1,13 @@
 | My Skills | contact |
 |:---:|:---:|
 | [![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,github&perline=2)](https://skillicons.dev) | <img width="280" alt="fluxi" src="https://avatars.githubusercontent.com/u/264670553?v=4" /> |
-| [![fluxi.hu](https://img.shields.io/badge/fluxi.hu-0EA5E9.svg?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fluxi.hu) | [![matekut.hu](https://img.shields.io/badge/matekut.hu-7C3AED.svg?style=for-the-badge&logo=readthedocs&logoColor=white)](https://matekut.hu) |
+| [![matekut.hu](https://img.shields.io/badge/matekut.hu-7C3AED.svg?style=for-the-badge&logo=readthedocs&logoColor=white)](https://matekut.hu) | [![fluxi.hu](https://img.shields.io/badge/fluxi.hu-0EA5E9.svg?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fluxi.hu) |
 
 yo, im fluxi.
 
 i build sites and games, then immediately start the next one before the last one is done lol
 
-**[fluxi.hu](https://fluxi.hu)** · **[matekut.hu](https://matekut.hu)**
+**[matekut.hu](https://matekut.hu)** · **[fluxi.hu](https://fluxi.hu)**
 
 <hr>
 
